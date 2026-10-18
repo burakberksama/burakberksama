@@ -1,103 +1,38 @@
-# Hi, I'm Burak Berk Şama 👋
+# Burak Berk Şama
 
-💻 Software Developer
-🎓 Computer Engineer | MSc Student at Pamukkale University  
-🚀 Focused on building scalable and maintainable web applications  
+**Corporate Web Developer · Laravel & Filament · AI Solutions**
+Computer Engineer · MSc student at Pamukkale University · Denizli, Türkiye
 
----
-
-## 🧠 About Me
-
-I am a Computer Engineer with a strong interest in backend development and modern web technologies. I actively develop projects using Laravel, PHP, and MySQL, and continuously improve myself by building real-world applications.
-
-I also work as a **Generative AI Trainer**, where I both use and teach AI tools. This experience improves my ability to learn quickly, adapt to new technologies, and explain complex concepts clearly.
-
-I also have experience with Java and Python, which helped me build strong problem-solving and algorithmic thinking skills.
+🌐 **[burakberksama.com](https://burakberksama.com)** — services, projects and writing
 
 ---
 
-## 🔧 Tech Stack
+## What I do
 
-**Backend (Primary Focus):**
-- Laravel (PHP)
-- REST API Development
-- MVC Architecture
+- **Corporate websites** — custom design, mobile-first, technical SEO, multilingual
+- **Admin panels & client portals** — Laravel + Filament for content, customers and operations
+- **Maintenance & technical SEO** — hosting, updates, performance, structured data
 
-**Database:**
-- MySQL
-- SQL
+## Selected work
 
-**Frontend:**
-- HTML, CSS
-- Tailwind CSS
-- JavaScript
+| Project | What | Stack |
+|---|---|---|
+| [Sardur Engineering](https://burakberksama.com/en/projects/sardur-muhendislik) | Corporate site, admin panel and client portal with photo/video reports and one-click email updates | Laravel, Filament, Livewire, MySQL |
+| [Clinical Psychologist Website](https://burakberksama.com/en/projects/denizli-klinik-psikolog) | Corporate site built from scratch with a content panel and SEO foundation | Laravel, Filament, Tailwind CSS |
+| [Financial News Sentiment](https://burakberksama.com/en/projects/finansal-duygu-analizi) | Turkish/English headline sentiment service, real-world validated | Python, PyTorch, XLM-RoBERTa, FastAPI |
 
-**Additional Languages:**
-- Java
-- Python
+## Writing
 
-**Other:**
-- Git & GitHub
-- Basic AI & Data Science (Pandas, Scikit-learn, NLP)
+- [What should a psychologist website look like? (2025 regulation)](https://burakberksama.com/en/blog/psikolog-web-sitesi-nasil-olmali)
+- [What is Filament? A guide to Laravel admin panels](https://burakberksama.com/en/blog/filament-nedir-laravel-yonetim-paneli)
+- [Turkish text classification with XLM-RoBERTa](https://burakberksama.com/en/blog/xlm-roberta-turkce-metin-siniflandirma)
 
----
+## Stack
 
-## 📌 Featured Projects
+Laravel · PHP · Filament · Livewire · Tailwind CSS · Alpine.js · MySQL · Python · PyTorch · Git
 
-### 🚀 Sardur Engineering (Showcase)
-Full-stack corporate web application including:
-- Corporate website
-- Admin panel (Filament)
-- Customer portal  
+## Also
 
-🔗 https://sardurmuhendislik.com
+Generative AI trainer at Habitat Association — teaching young people (15–30) effective prompt writing and practical use of AI tools.
 
----
-
-### ⚖️ EA Hukuk Web Application
-Corporate web application developed for a law firm.
-
-- Laravel-based backend structure  
-- Database-driven content management  
-- MVC architecture  
-
----
-
-## 🎯 What I Focus On
-
-- Backend Development with Laravel  
-- Clean and maintainable code structure  
-- Database design and optimization  
-- Building real-world scalable applications  
-
----
-
-## 🤝 Experience
-
-- **Software Development Intern @ Batunet**
-  - Developed a plagiarism detection system using Java  
-- **Software Development Intern @ Kodpit**
-  - Built a stock tracking desktop application using Java  
-
----
-
-## 📚 Currently
-
-- MSc in Computer Engineering  
-- Actively developing Laravel-based projects  
-- Improving backend and system design skills  
-
----
-
-## 📫 Contact
-
-- 📧 burakberksama@gmail.com  
-- 🔗 LinkedIn: https://linkedin.com/in/burakberksama  
-
----
-
-## ⚡ Fun Fact
-
-I not only build software, but also teach AI tools and help others learn technology 🚀
-
----
+📫 burakberksama@gmail.com · [LinkedIn](https://www.linkedin.com/in/burakberksama/)
