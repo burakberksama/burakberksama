@@ -20,8 +20,8 @@ I build end-to-end products where web engineering meets AI: production Laravel p
 
 ## Free tools on my site
 
-- **[Live Filament demo](https://burakberksama.com/canli-demo)** — a dental clinic admin panel; every visitor gets a private sandbox database
-- **[Site analysis](https://burakberksama.com/site-analizi)** — checks a website on 28 points: security, speed, SEO, mobile, privacy
+- **[Live Filament demo](https://burakberksama.com/canli-demo)** — a dental clinic admin panel; every visitor gets a private SQLite sandbox that is deleted after two hours · [Showcase](https://github.com/burakberksama/filament-canli-demo)
+- **[Site analysis](https://burakberksama.com/site-analizi)** — checks a website on 28 points behind an SSRF-safe fetcher (private-IP blocking, DNS pinning, per-hop redirect checks) · [Showcase](https://github.com/burakberksama/site-analizi)
 - **[Prompt lab](https://burakberksama.com/prompt-laboratuvari)** — builds a structured prompt for ChatGPT, Claude or Gemini in six steps
 - **[Project planner](https://burakberksama.com/proje-planlayici)** and **[compliance checklists](https://burakberksama.com/kontrol-listeleri)** — scope and legal requirements (KVKK, cookies, sector rules) for new websites
 
